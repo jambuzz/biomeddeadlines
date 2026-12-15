@@ -59,7 +59,7 @@
     "location": "Berlin, Germany",
     "url": "https://www.esmo.org/meetings",
     "requirements": "Background, Methods, Results, Conclusions format. Max 2,000 characters (excluding spaces).",
-    "pageHash": "8f0844243cd688d6353a6d8ba5baaf68"
+    "pageHash": "3be8c268f5c742d83fc364281c389521"
   },
   {
     "name": "DDW 2026",
@@ -96,7 +96,7 @@
     "location": "London, UK",
     "url": "https://congress.eular.org/",
     "requirements": "Must not have been previously published. Max 3,600 characters.",
-    "pageHash": "9b7e3568af3d435b61bcc774f84d3bd1"
+    "pageHash": "9ca3aec6e9869a7f517d799f9d1e120a"
   },
   {
     "name": "BIO International 2026",
@@ -135,7 +135,7 @@
     "location": "Washington, DC",
     "url": "https://www.auanet.org/",
     "requirements": "2,280 character limit including spaces. 1 graphic allowed.",
-    "pageHash": "2feec5754363bb87b699029eec7add88"
+    "pageHash": "b83910f8f1121c00ff1d9eb72377e736"
   },
   {
     "name": "AACR Annual Meeting 2026",
@@ -233,7 +233,7 @@
     "location": "San Diego, CA",
     "url": "https://accscientificsession.acc.org/",
     "requirements": "Abstracts must be structured (Background, Methods, Results, Conclusion).",
-    "pageHash": "8532e390153ab539cd90632c6490b56b"
+    "pageHash": "365693c44a0aa3b7ffb128b608471892"
   },
   {
     "name": "ESC Congress 2026",
@@ -252,7 +252,7 @@
     "location": "Paris, France",
     "url": "https://www.escardio.org/Congresses-&-Events/ESC-Congress",
     "requirements": "No fee for submission. Max 3,000 characters.",
-    "pageHash": "01ec74ad1bff8dec5683ab6f5da24df2"
+    "pageHash": "b49a635913dc7112a2e716e9b55d689e"
   },
   {
     "name": "AAN 2026",
@@ -272,7 +272,7 @@
     "location": "Boston, MA",
     "url": "https://www.aan.com/events/annual-meeting",
     "requirements": "Max 250 words. Only 1 data table allowed.",
-    "pageHash": "961396680fc3565b66bdae1472fc7144"
+    "pageHash": "88625a36e5f7505f248854aaa7dd2a79"
   },
   {
     "name": "IDWeek 2026",
@@ -292,7 +292,7 @@
     "location": "Atlanta, GA",
     "url": "https://idweek.org/",
     "requirements": "Max 1,950 characters. References are not included in the limit.",
-    "pageHash": "718eac531a9ac9a10eacf27171a7aaab"
+    "pageHash": "4444765a6066028c365ab067d626f420"
   },
   {
     "name": "ECCMID 2026 (ESCMID Global)",
@@ -331,7 +331,7 @@
     "location": "Denver, CO",
     "url": "https://www.croiconference.org/",
     "requirements": "Max 2,500 characters. No tables or figures allowed in initial abstract submission.",
-    "pageHash": "d2752aab2976f85383fda8ec455159d3"
+    "pageHash": "4de445fd742698e6b4f57dc2bbc029d6"
   },
   {
     "name": "ENDO 2026",
@@ -391,7 +391,7 @@
     "location": "Vienna, Austria",
     "url": "https://www.easd.org/",
     "requirements": "Max 3,200 characters including spaces. One table or figure permitted.",
-    "pageHash": "8cbd3cf6565f8ad34ecd6a02c944dd66"
+    "pageHash": "811ef6383fb5c51cfd2a53582f8d8777"
   },
   {
     "name": "ATS 2026",
@@ -451,7 +451,7 @@
     "location": "Washington, DC",
     "url": "https://rheumatology.org/annual-meeting",
     "requirements": "Max 2,750 characters (excluding spaces). 2 graphics allowed.",
-    "pageHash": "c099f12c2921a89d107831c2fded81c8"
+    "pageHash": "69afdc663ac1bc0269dcb6d924b4900b"
   },
   {
     "name": "ASN Kidney Week 2026",
@@ -470,7 +470,7 @@
     "location": "Los Angeles, CA",
     "url": "https://www.asn-online.org/education/kidneyweek/",
     "requirements": "Max 2,500 characters. Sponsoring member required if first author is not a member.",
-    "pageHash": "b16fe044151305d2ebf900aeb0187795"
+    "pageHash": "94fc28a3ce6ad7521ba8be17568446b1"
   },
   {
     "name": "AAI IMMUNOLOGY 2026",
@@ -507,7 +507,7 @@
     "location": "TBD",
     "url": "https://sitcancer.confex.com/sitcancer/ss26/cfp.cgi",
     "requirements": "SITC membership highly encouraged. Trial in progress abstracts accepted.",
-    "pageHash": "10ec680fa61bdd4acec171d8b315c5fb"
+    "pageHash": "dc904355e290fb96608279d3b96b5cde"
   },
   {
     "name": "ASHG 2026",
@@ -547,7 +547,7 @@
     "location": "San Diego, CA",
     "url": "https://www.ascb.org/meetings-events/",
     "requirements": "Max 3,000 characters. No tables or figures in abstract text.",
-    "pageHash": "bae369b298756e44f5f5faf0c1227279"
+    "pageHash": "465ce051ff103c2e018c440416a59635"
   },
   {
     "name": "BPS 2026",
@@ -566,7 +566,7 @@
     "location": "Los Angeles, CA",
     "url": "https://www.biophysics.org/meetings-events/annual-meeting",
     "requirements": "Max 3,000 characters (including spaces). First author must present.",
-    "pageHash": "0fbfe1f889784276846ab9e491481215"
+    "pageHash": "19191855481911bd8017cdc1630c6f87"
   },
   {
     "name": "BMES 2026",
@@ -586,7 +586,7 @@
     "location": "Baltimore, MD",
     "url": "https://www.bmes.org/annualmeeting",
     "requirements": "1 page maximum. Must include Introduction, Materials/Methods, Results/Discussion, Conclusion.",
-    "pageHash": "5aa1fed75678b06a7cc48c6f9e72e92d"
+    "pageHash": "13f2891e4e2145bb844eb9f0c0baa206"
   },
   {
     "name": "IEEE EMBC 2026",
@@ -645,7 +645,7 @@
     "location": "San Jose, CA",
     "url": "https://www.synbiobeta.com/",
     "requirements": "Poster pitches available. Focus should be on translational synbio/biotech.",
-    "pageHash": "608d25d4f1503a7ab2b56598d95db70c"
+    "pageHash": "eca0a5f3439a30666091bcdfb4e10c43"
   },
   {
     "name": "ASTRO 2026",
@@ -705,7 +705,7 @@
     "location": "Vienna, Austria",
     "url": "https://www.myesr.org/congress",
     "requirements": "Max 250 words. Separate tracks for scientific papers and educational exhibits.",
-    "pageHash": "516ce09aa0e6ff516c12ffffa362e967"
+    "pageHash": "c90bc8f072ac6bfb4c451d202bfe1990"
   },
   {
     "name": "ISMRM 2026",
@@ -744,7 +744,7 @@
     "location": "Washington, DC",
     "url": "https://am.snmmi.org/",
     "requirements": "Max 2,000 characters. Up to 2 figures/images permitted.",
-    "pageHash": "ab3e0f46d5c6f7e64023c507d6b5c597"
+    "pageHash": "bdaa83cc53e1bd3b56bd321b20f8906b"
   },
   {
     "name": "AASLD 2026",
@@ -802,7 +802,7 @@
     "location": "Montreal, Canada",
     "url": "https://www.iscb.org/",
     "requirements": "Focuses on computational biology. Proceeding and poster tracks available.",
-    "pageHash": "72ec64e51dc18d578a0ae6f190a0ccf3"
+    "pageHash": "3787ed7eb70e2ab3f33bea20ec2c5928"
   },
   {
     "name": "ACMG 2026",
@@ -899,7 +899,7 @@
     "location": "Las Vegas, NV",
     "url": "https://www.himss.org/global-conference",
     "requirements": "Proposals must demonstrate applied tech solutions, not conceptual ideas.",
-    "pageHash": "25456249e9b3e24ff265a8ddab09d58a"
+    "pageHash": "f93f4436e444a3d6e80e58e77a939dd2"
   },
   {
     "name": "ONS Congress 2026",
@@ -917,7 +917,7 @@
     "location": "Orlando, FL",
     "url": "https://www.ons.org/congress",
     "requirements": "Max 300 words. Non-research/evidence-based practice tracks available.",
-    "pageHash": "7fd3d6c8ba3a00c0afb55d522bd017ec"
+    "pageHash": "f654a6611559655fc7f7267d4c962ec3"
   },
   {
     "name": "AST 2026",
@@ -936,7 +936,7 @@
     "location": "San Diego, CA",
     "url": "https://www.myast.org/",
     "requirements": "Max 2,500 characters. ATC joint meeting guidelines apply.",
-    "pageHash": "4696c544df81f6bd4443594e8d7e6776"
+    "pageHash": "a55eee5ca2db8ed708f7ef3baf30eab3"
   },
   {
     "name": "APA 2026",
@@ -1020,7 +1020,7 @@
     "url": "https://www.astmh.org/",
     "deadlineUrl": "https://www.astmh.org/annual-meeting/call-for-abstracts",
     "requirements": "Max 300 words. $55 fee. No tables, figures, or graphs allowed.",
-    "pageHash": "01e8a1bb118cd6750ab9b94c5afb9edf"
+    "pageHash": "ad5b6763fa8f2eb030d8680520877fb3"
   },
   {
     "name": "WMIC 2026",
@@ -1103,7 +1103,7 @@
     "url": "https://www.aabb.org/",
     "deadlineUrl": "https://www.aabb.org/annual-meeting/call-for-abstracts",
     "requirements": "Max 300 words. Tables permitted but count towards word limit.",
-    "pageHash": "9538ecb5acb379c3c7f05483c813afc1"
+    "pageHash": "c53a70b029684287327c85ccf636b2f1"
   },
   {
     "name": "AMP 2026",
@@ -1126,7 +1126,7 @@
     "url": "https://amp26.amp.org/",
     "deadlineUrl": "https://amp26.amp.org/abstract-posters/abstract-submission-information/",
     "requirements": "Abstract submission deadline June 30, 2026. See official AMP abstract submission page for current formatting rules.",
-    "pageHash": "fa17cd0dec781aad67d4dfd3e93024d1"
+    "pageHash": "48e528c76ff030afee87b9b20d4551a3"
   },
   {
     "name": "ASCP/CAP-ACP 2026",
@@ -1171,7 +1171,7 @@
     "url": "https://www.cap.org/calendar/events/cap26",
     "deadlineUrl": "https://events.cap.org/event/CAP26/abstract-program",
     "requirements": "Abstract submission opened January 7, 2026 and closed March 4, 2026.",
-    "pageHash": "fa543aeed40bf23ed50cf16892f09ff4"
+    "pageHash": "ee4d5e3605e917c0a9a8ffe2a0ad9587"
   },
   {
     "name": "USCAP 2026",
@@ -1192,7 +1192,7 @@
     "location": "San Antonio, TX",
     "url": "https://uscap.org/uscap-annual-meeting/",
     "requirements": "Major pathology annual meeting. Check official annual meeting materials for current abstract cycle details.",
-    "pageHash": "99ec0d7a787964d809870f7b6dde2728"
+    "pageHash": "8b6486f9254aa96ed6b4662efb06d07c"
   },
   {
     "name": "ECP 2026",
@@ -1214,7 +1214,7 @@
     "url": "https://www.esp-pathology.org/event/ecp2026/",
     "deadlineUrl": "https://www.esp-pathology.org/event/ecp2026/",
     "requirements": "Abstract and bursary application deadline April 8, 2026.",
-    "pageHash": "02b48d0e14e3be72d7e0c74cc2859f47"
+    "pageHash": "7a1caa6cb0c2c57d69b60a018bece61a"
   },
   {
     "name": "AANS 2026",
@@ -1276,7 +1276,7 @@
     "url": "https://www.asahq.org/annualmeeting",
     "deadlineUrl": "https://www.asahq.org/annualmeeting/abstracts",
     "requirements": "Scientific abstracts accepted January 6 through March 31, 2026.",
-    "pageHash": "c0b381302f4803c7ae2be40c91d7ee57"
+    "pageHash": "0496f15707c32de201da8b11e01a9015"
   },
   {
     "name": "AAO 2026",
@@ -1297,7 +1297,7 @@
     "url": "https://www.aao.org/annual-meeting",
     "deadlineUrl": "https://www.aao.org/annual-meeting/present/submit-abstracts",
     "requirements": "Paper and poster abstracts due April 14, 2026 at 11:59 PM Pacific.",
-    "pageHash": "fb6f53a46a04531e8a70f61b911b45a4"
+    "pageHash": "0caa998bf797b5091128494ad880d3ad"
   },
   {
     "name": "SAEM26",
@@ -1319,7 +1319,7 @@
     "url": "https://www.saem.org/meetings-and-events/annual-meeting",
     "deadlineUrl": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/abstracts",
     "requirements": "Structured abstract required. No illustrations, images, or graphs in the submission.",
-    "pageHash": "275ec13e3dca19917692e07183c6578a"
+    "pageHash": "509a670fb9f6e7b0136821769e6ac0fd"
   },
   {
     "name": "ACEP Research Forum 2026",
@@ -1359,7 +1359,7 @@
     "url": "https://connect.sgim.org/annualmeeting/home",
     "deadlineUrl": "https://connect.sgim.org/annualmeeting/program/call-for-submissions",
     "requirements": "Abstracts, clinical vignettes, and innovations all closed December 12, 2025.",
-    "pageHash": "132025f4a289afc3c1bb7f8a0bc4edd5"
+    "pageHash": "422c5a35639f0f4518b56ddc4b3bf48c"
   },
   {
     "name": "ACP Internal Medicine 2026",
@@ -1380,7 +1380,7 @@
     "url": "https://annualmeeting.acponline.org/",
     "deadlineUrl": "https://www.acponline.org/meetings-courses/internal-medicine-meeting/competitions-events/abstract-competition",
     "requirements": "Abstract Competition deadline November 21, 2025 at 11:59 PM Eastern.",
-    "pageHash": "4b4f39639e2cd1e5db63bccf5acb1d88"
+    "pageHash": "fafca704bbedbf2ad487a113c9256e27"
   },
   {
     "name": "SCCM Critical Care Congress 2026",
@@ -1504,7 +1504,7 @@
     "url": "https://www.plasticsurgerythemeeting.com/",
     "deadlineUrl": "https://submit.plasticsurgery.org/Submit/SubmitLandingPage?eventKey=TM26",
     "requirements": "Abstracts due April 30, 2026 at 11:59 PM Pacific.",
-    "pageHash": "8b6e30fc3c03da955918c1dd2f95a8b7"
+    "pageHash": "01b47929e05fe93da9311435fdc1be35"
   },
   {
     "name": "VAM26",
@@ -1570,7 +1570,7 @@
     "url": "https://annualmeeting.asgct.org/",
     "deadlineUrl": "https://annualmeeting.asgct.org/abstracts",
     "requirements": "Abstract deadline February 3, 2026 at 8 PM Eastern. Late-breaking abstracts accepted February 16 through March 13, 2026.",
-    "pageHash": "d7bf13a8ec3300565c196d47425ddbc0"
+    "pageHash": "02113da2eb0c91b4d7e7ce1a39b07d95"
   },
   {
     "name": "ASM Microbe 2026",
@@ -1616,7 +1616,7 @@
     "url": "https://www.aaps.org/pharmsci360",
     "deadlineUrl": "https://www.aaps.org/pharmsci360/education/posters",
     "requirements": "Early poster submission deadline April 29, 2026. Late-breaking poster deadline July 15, 2026.",
-    "pageHash": "14c8a9cdc220724d4aa999199c14e3a1"
+    "pageHash": "ca18760fe525879b21ad67df439d71c1"
   },
   {
     "name": "AAFP FUTURE 2026",
@@ -1635,7 +1635,7 @@
     "url": "https://www.aafp.org/events/future.html",
     "deadlineUrl": "https://www.aafp.org/news/education-professional-development/2026future-posters.html",
     "requirements": "Poster competition deadline April 1, 2026. Student and resident posters accepted.",
-    "pageHash": "475e70b2961339d3f5dfabf0b68eeb55"
+    "pageHash": "ee8548656b53228abcf9796d74b270fd"
   },
   {
     "name": "AAPM 2026",
@@ -1681,7 +1681,7 @@
     "url": "https://www.estro.org/Congresses-Meetings",
     "deadlineUrl": "https://www.estro.org/Congresses-Meetings/ESTRO-2026",
     "requirements": "Max 3,000 characters. European counterpart to ASTRO \u2014 strong on physics and biology.",
-    "pageHash": "9229193b29d42c5daac6eaf646723663"
+    "pageHash": "0287de25cff27d1b710774d64883a719"
   },
   {
     "name": "PTCOG 2026",
@@ -1747,7 +1747,7 @@
     "location": "TBD",
     "url": "https://www.surgonc.org/",
     "requirements": "Max 300 words. Case reports not accepted. Clinical and translational tracks available.",
-    "pageHash": "8ab5d2cf61ff20a5e5978c1fd2111bff"
+    "pageHash": "505fc35d232fc6f36f630fd77fbe0b38"
   },
   {
     "name": "ABRCMS 2026",
@@ -1897,7 +1897,7 @@
     "url": "https://www.grc.org/find-a-conference/?title=cancer",
     "requirements": "Application-based, not standard abstract submission. Highly selective and prestigious. Poster presentations for grad students and postdocs.",
     "notes": "Multiple cancer-related GRCs run throughout summer. Each has its own deadline. Check the website for the specific track (e.g., Radiation, Tumor Immunology, Metastasis).",
-    "pageHash": "2faa61f7f8bb1ffc087de5d1bf0ae17a"
+    "pageHash": "408ac990ddf2e2b6ebd6360e6681e22b"
   },
   {
     "name": "Keystone Symposia 2026",
@@ -1919,7 +1919,7 @@
     "url": "https://www.keystonesymposia.org/",
     "requirements": "Scholarship applications available. Abstracts reviewed for poster/short talk selection. Rolling deadlines by topic.",
     "notes": "Multiple symposia throughout the year on focused topics (e.g., DNA repair, cancer metabolism, immunotherapy). Check website for the specific meeting relevant to your research.",
-    "pageHash": "f14f0a87ac1745f8f21ca6250635806a"
+    "pageHash": "46dd1a0fdaab8267a6bd590b875a0814"
   },
   {
     "name": "ACRP 2027",
